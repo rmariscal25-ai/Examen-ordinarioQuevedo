@@ -6,7 +6,7 @@
 
 .link-cuadro{
     display: inline-block;
-    padding: 10px 30px;
+    padding: 10px 90px;
     background-color:rgb(25, 128, 247);
     text-decoration:  none;
     color: black;
@@ -16,10 +16,10 @@
 .Cuadro-azul{
     display: flex;
     justify-content: center;
-    width: 1000px;
-    height: 400px;
+    width: 900px;
+    height: 500px;
     padding:0px 100px;
-    margin-left: 13%;
+    margin-left: 15%;
     background-color: aqua;
     border: 20px solid blue;
     border-radius: 20px;
@@ -37,4 +37,15 @@ input{
 .texto-azul{
     margin-top: 25%;
     margin-bottom: 100px;
+}
+
+.boton{
+    padding: 70px 60px 80px;
+   margin-top:200px;
+   margin-bottom:700px;
+   margin-left: 70px;
+   text-decoration: none;
+   color: blue;
+   border: 1px solid rgb(102, 94, 94);
+   background-color: white;
 }
